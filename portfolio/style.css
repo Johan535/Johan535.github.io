@@ -12,3 +12,5 @@
 .cloud{background:#ffe5bc}.dialog{display:grid;gap:14px;width:min(100%,340px);justify-self:center}
 .dialog span{background:white;border:2px solid;border-radius:18px 18px 18px 3px;padding:12px 18px;justify-self:start;font-weight:600}
 .dialog span+span{background:#ffce5a;border-radius:18px 18px 3px 18px;justify-self:end}
+
+.nuantu{background:#d6eaff}.nt-art{justify-self:center;width:min(100%,340px);transform:rotate(-3deg)}

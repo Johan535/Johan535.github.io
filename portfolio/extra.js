@@ -52,5 +52,7 @@ const achievements=[
 ];
 for(const [year,cn,eng,desc,info] of achievements){
  const article=document.createElement('article');article.className='line';const tm=document.createElement('time');tm.textContent=year;
- const box=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=t(cn,eng);p.textContent=t(desc,info);box.append(h,p);article.append(tm,box);$('extra').append(article);
+ const box=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=t(cn,eng);p.textContent=t(desc,info);box.append(h,p);
+ if(cn.includes('暖途智寻')){const a=document.createElement('a');a.href='https://johan535.github.io/nuantu-zhixun/';a.textContent=t('打开项目演示 ↗','Try the prototype ↗');box.append(a)}
+ article.append(tm,box);$('extra').append(article);
 }
