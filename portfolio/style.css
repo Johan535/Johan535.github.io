@@ -3,3 +3,12 @@
 @media(max-width:600px){nav{height:auto;padding:13px 0 9px;flex-wrap:wrap;gap:9px}.links{order:4;width:100%;justify-content:space-between;padding-top:4px;font-size:15px}#lang{margin-left:auto}.brand{font-size:18px}.gh{font-size:13px;padding:3px 12px;min-height:32px}.hero{padding-top:32px;gap:12px}h1{font-size:56px}.hero .actions{margin-top:20px}.feature .actions{gap:12px}.feature{padding:20px 16px}.feature p{font-size:15px}.reading{padding-top:0}.line h3{font-size:19px}footer strong{width:100%}.intro button{float:none;margin-bottom:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{body{background:white;font-size:10pt}header,footer,button{display:none}main{width:100%}.cv h1{font-size:22pt}.cv section{padding:6pt 0}.cv h2{font-size:14pt;margin:0}.cv h3,.cv b{font-size:10pt}.cv .line{grid-template-columns:17% 1fr;padding:4pt 0;gap:8pt;break-inside:avoid}.cv .line p{margin:0;max-width:none}.cv main{line-height:1.4}}
+
+.feature{position:relative;isolation:isolate}
+.feature .button:after{content:"";position:absolute;inset:0;border-radius:30px;z-index:1}
+.feature .button:hover{transform:none}
+.feature .actions a:not(.button){position:relative;z-index:2}
+.feature:has(.button:hover),.feature:has(.button:focus-visible){box-shadow:6px 7px var(--iris)}
+.cloud{background:#ffe5bc}.dialog{display:grid;gap:14px;width:min(100%,340px);justify-self:center}
+.dialog span{background:white;border:2px solid;border-radius:18px 18px 18px 3px;padding:12px 18px;justify-self:start;font-weight:600}
+.dialog span+span{background:#ffce5a;border-radius:18px 18px 3px 18px;justify-self:end}
